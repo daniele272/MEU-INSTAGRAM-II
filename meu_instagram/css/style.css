@@ -1,0 +1,90 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= CENTRALIZA TUDO ================= */
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ================= CARD (LOGIN E CADASTRO) ================= */
+.container {
+    width: 350px;
+    background: white;
+    padding: 25px; /* padronizado */
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ================= TÍTULO ================= */
+h2 {
+    margin-bottom: 20px;
+    text-align: center; /* centraliza título */
+}
+
+/* ================= FORM ================= */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= INPUTS ================= */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0; /* mais uniforme */
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* SELECT igual input */
+select {
+    background: white;
+}
+
+/* ================= BOTÃO ================= */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1877f2; /* mais bonito */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #145dbf;
+}
+
+/* ================= ERRO ================= */
+.erro {
+    color: red;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* ================= LINK ================= */
+a {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    color: #1877f2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
